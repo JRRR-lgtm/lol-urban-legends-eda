@@ -1,0 +1,163 @@
+Name,Class,Role,Tier,Win %,Pick %,Ban %,Kda,Title,Difficulty,Resource,Rangetype,Date,Damage,Toughness,Control,Mobility,Utility,Adaptivetype
+Aatrox,Fighter,TOP,S,47.68%,6.62%,11.98%,1.77,the Darkin Blade,2.0,Blood Well,Melee,2013-06-13,3.0,3.0,2.0,2.0,2.0,Physical
+Ahri,Mage,MID,S,49.50%,5.81%,1.73%,2.58,the Nine-Tailed Fox,2.0,Mana,Ranged,2011-12-14,3.0,1.0,2.0,3.0,1.0,Magic
+Akali,Assassin,MID,S,48.41%,8.11%,13.02%,2.37,the Rogue Assassin,2.0,Energy,Melee,2010-05-11,3.0,1.0,1.0,3.0,1.0,Physical
+Akshan,Marksman,MID,A,51.62%,2.75%,3.79%,2.26,the Rogue Sentinel,3.0,Mana,Ranged,2021-07-22,3.0,1.0,1.0,3.0,2.0,Physical
+Alistar,Tank,SUPPORT,B,50.09%,2.67%,0.60%,2.46,the Minotaur,1.0,Mana,Melee,2009-02-21,1.0,3.0,3.0,1.0,2.0,Magic
+Amumu,Tank,SUPPORT,A,52.39%,4.09%,5.20%,2.18,the Sad Mummy,1.0,Mana,Melee,2009-06-26,2.0,3.0,3.0,1.0,1.0,Magic
+Anivia,Mage,MID,S,53.22%,3.60%,3.56%,3.03,the Cryophoenix,3.0,Mana,Ranged,2009-07-10,3.0,1.0,3.0,1.0,2.0,Magic
+Annie,Mage,MID,C,49.13%,1.29%,0.37%,2.3,the Dark Child,1.0,Mana,Ranged,2009-02-21,3.0,1.0,3.0,1.0,2.0,Magic
+Aphelios,Marksman,ADC,D,46.60%,3.48%,0.51%,1.95,the Weapon of the Faithful,3.0,Mana,Ranged,2019-12-11,3.0,1.0,2.0,1.0,1.0,Physical
+Ashe,Marksman,SUPPORT,S,50.02%,8.75%,6.03%,2.44,the Frost Archer,1.0,Mana,Ranged,2009-02-21,2.0,1.0,3.0,1.0,2.0,Physical
+Aurelion Sol,Mage,MID,C,50.42%,0.71%,0.27%,2.54,The Star Forger,3.0,Mana,Ranged,2016-03-24,3.0,1.0,2.0,2.0,1.0,Magic
+Azir,Mage,MID,C,46.31%,2.40%,0.51%,2.12,the Emperor of the Sands,3.0,Mana,Ranged,2014-09-16,3.0,1.0,2.0,2.0,1.0,Magic
+Bard,Support,SUPPORT,A,50.30%,3.25%,0.48%,3.1,the Wandering Caretaker,3.0,Mana,Ranged,2015-03-12,1.0,1.0,3.0,2.0,3.0,Magic
+Bel'Veth,Fighter,JUNGLE,A,50.94%,3.89%,8.20%,2.39,the Empress of the Void,2.0,,Melee,2022-06-09,3.0,1.0,2.0,3.0,1.0,Physical
+Blitzcrank,Tank,SUPPORT,God,51.75%,7.49%,18.25%,2.46,the Great Steam Golem,1.0,Mana,Melee,2009-09-02,1.0,2.0,3.0,1.0,1.0,Magic
+Brand,Mage,SUPPORT,B,50.72%,3.32%,4.03%,1.85,the Burning Vengeance,2.0,Mana,Ranged,2011-04-12,3.0,1.0,2.0,1.0,1.0,Magic
+Braum,Support,SUPPORT,C,48.89%,1.71%,0.27%,2.68,the Heart of the Freljord,2.0,Mana,Melee,2014-05-12,1.0,2.0,3.0,1.0,2.0,Magic
+Caitlyn,Marksman,ADC,God,50.37%,20.28%,18.56%,2.3,the Sheriff of Piltover,1.0,Mana,Ranged,2011-01-04,3.0,1.0,2.0,2.0,1.0,Physical
+Camille,Fighter,TOP,S,50.33%,5.90%,2.54%,1.97,the Steel Shadow,3.0,Mana,Melee,2016-12-07,3.0,2.0,2.0,3.0,1.0,Physical
+Cassiopeia,Mage,MID,A,51.64%,2.64%,1.68%,2.25,the Serpent's Embrace,3.0,Mana,Ranged,2010-12-14,3.0,1.0,3.0,1.0,1.0,Magic
+Cho'Gath,Tank,TOP,B,50.27%,1.81%,0.76%,2.06,the Terror of the Void,1.0,Mana,Melee,2009-06-26,2.0,3.0,2.0,1.0,1.0,Magic
+Corki,Marksman,MID,C,48.61%,0.87%,0.16%,2.23,the Daring Bombardier,2.0,Mana,Ranged,2009-09-19,3.0,1.0,1.0,2.0,1.0,Physical
+Darius,Fighter,TOP,God,49.88%,9.34%,22.42%,1.87,the Hand of Noxus,2.0,Mana,Melee,2012-05-23,3.0,2.0,2.0,1.0,1.0,Physical
+Diana,Fighter,JUNGLE,S,50.55%,6.61%,4.60%,2.55,Scorn of the Moon,1.0,Mana,Melee,2012-08-07,3.0,2.0,2.0,2.0,1.0,Magic
+Dr. Mundo,Marksman,TOP,A,49.64%,4.07%,10.03%,1.86,the Madman of Zaun,1.0,Health,Melee,2009-09-02,2.0,3.0,1.0,1.0,1.0,Physical
+Draven,Fighter,ADC,A,49.66%,7.55%,22.14%,2.12,the Glorious Executioner,2.0,Mana,Ranged,2012-06-06,3.0,1.0,1.0,2.0,1.0,Physical
+Ekko,Assassin,JUNGLE,S,50.98%,7.27%,6.21%,2.81,the Boy Who Shattered Time,3.0,Mana,Melee,2015-05-29,3.0,2.0,2.0,3.0,1.0,Magic
+Elise,Mage,JUNGLE,God,52.37%,6.93%,11.73%,2.9,the Spider Queen,2.0,Mana,Ranged,2012-10-26,2.0,2.0,2.0,2.0,1.0,Magic
+Evelynn,Assassin,JUNGLE,A,50.54%,4.44%,7.79%,3.01,Agony's Embrace,2.0,Mana,Melee,2009-05-01,2.0,2.0,1.0,2.0,2.0,Magic
+Ezreal,Marksman,ADC,God,48.39%,18.55%,3.53%,2.4,the Prodigal Explorer,1.0,Mana,Ranged,2010-03-16,3.0,1.0,1.0,3.0,1.0,Physical
+Fiddlesticks,Mage,JUNGLE,A,52.09%,3.68%,2.87%,2.84,the Ancient Fear,2.0,Mana,Ranged,2009-02-21,3.0,1.0,3.0,1.0,1.0,Magic
+Fiora,Fighter,TOP,God,50.72%,7.62%,21.28%,1.72,the Grand Duelist,2.0,Mana,Melee,2012-02-29,3.0,2.0,2.0,2.0,2.0,Physical
+Fizz,Assassin,MID,B,49.73%,3.08%,3.12%,2.4,the Tidal Trickster,2.0,Mana,Melee,2011-11-15,3.0,1.0,2.0,3.0,1.0,Magic
+Galio,Tank,MID,A,51.32%,2.31%,0.31%,2.71,the Colossus,2.0,Mana,Melee,2010-08-10,2.0,3.0,3.0,2.0,1.0,Magic
+Gangplank,Fighter,TOP,God,50.56%,7.97%,9.81%,2.02,the Saltwater Scourge,3.0,Mana,Melee,2009-08-19,3.0,1.0,1.0,1.0,2.0,Physical
+Garen,Fighter,TOP,S,50.12%,5.48%,1.54%,2.03,The Might of Demacia,1.0,,Melee,2010-04-27,2.0,3.0,1.0,1.0,1.0,Physical
+Gnar,Fighter,TOP,B,48.68%,2.86%,0.35%,1.9,the Missing Link,3.0,Rage,Ranged,2014-08-14,2.0,1.0,1.0,2.0,1.0,Physical
+Gragas,Fighter,JUNGLE,B,51.00%,2.53%,0.85%,3.05,the Rabble Rouser,2.0,Mana,Melee,2010-02-02,2.0,3.0,3.0,2.0,1.0,Magic
+Graves,Marksman,JUNGLE,S,49.67%,6.62%,3.46%,2.66,the Outlaw,2.0,Mana,Ranged,2011-10-19,3.0,2.0,1.0,2.0,2.0,Physical
+Gwen,Fighter,TOP,B,49.30%,2.85%,0.79%,1.76,The Hallowed Seamstress,2.0,Mana,Melee,2021-04-15,3.0,2.0,1.0,3.0,1.0,Magic
+Hecarim,Fighter,JUNGLE,A,47.24%,5.59%,10.13%,2.58,the Shadow of War,2.0,Mana,Melee,2012-04-18,2.0,2.0,2.0,2.0,1.0,Physical
+Heimerdinger,Mage,SUPPORT,A,51.87%,4.07%,10.12%,2.1,the Revered Inventor,2.0,Mana,Ranged,2009-10-10,3.0,1.0,2.0,1.0,2.0,Magic
+Illaoi,Fighter,TOP,A,52.29%,4.55%,6.75%,1.48,the Kraken Priestess,2.0,Mana,Melee,2015-11-24,3.0,2.0,1.0,1.0,1.0,Physical
+Irelia,Fighter,MID,S,50.75%,6.70%,16.82%,1.85,the Blade Dancer,2.0,Mana,Melee,2010-11-16,2.0,2.0,2.0,3.0,2.0,Physical
+Ivern,Support,JUNGLE,B,50.92%,1.13%,0.44%,3.66,the Green Father,3.0,Mana,Ranged,2016-10-05,1.0,1.0,3.0,2.0,3.0,Magic
+Janna,Support,SUPPORT,A,51.30%,4.50%,1.50%,3.18,the Storm's Fury,1.0,Mana,Ranged,2009-09-02,1.0,1.0,3.0,1.0,3.0,Magic
+Jarvan IV,Tank,JUNGLE,B,48.94%,2.21%,0.20%,3.07,the Exemplar of Demacia,1.0,Mana,Melee,2011-03-01,2.0,2.0,2.0,2.0,2.0,Physical
+Jax,Fighter,TOP,God,51.94%,12.04%,21.85%,1.75,Grandmaster at Arms,1.0,Mana,Melee,2009-02-21,3.0,2.0,2.0,2.0,1.0,Physical
+Jayce,Fighter,TOP,A,50.29%,5.41%,2.13%,1.88,the Defender of Tomorrow,2.0,Mana,Melee,2012-07-07,3.0,1.0,1.0,2.0,2.0,Physical
+Jhin,Marksman,ADC,God,51.43%,17.41%,3.40%,3.06,the Virtuoso,2.0,Mana,Ranged,2016-02-01,3.0,1.0,2.0,1.0,1.0,Physical
+Jinx,Marksman,ADC,B,50.67%,7.44%,0.54%,2.32,the Loose Cannon,2.0,Mana,Ranged,2013-10-10,3.0,1.0,2.0,1.0,1.0,Physical
+K'Sante,Fighter,TOP,S,47.52%,7.24%,15.11%,1.97,the Pride of Nazumah,3.0,Mana,Melee,2022-11-02,2.0,3.0,3.0,2.0,2.0,Physical
+Kai'Sa,Marksman,ADC,God,50.83%,18.91%,3.81%,2.51,Daughter of the Void,2.0,Mana,Ranged,2018-03-07,3.0,1.0,1.0,3.0,1.0,Magic
+Kalista,Marksman,ADC,D,47.95%,2.66%,0.76%,2.22,the Spear of Vengeance,3.0,Mana,Ranged,2014-11-20,3.0,1.0,1.0,3.0,2.0,Physical
+Karma,Mage,SUPPORT,God,49.52%,9.99%,3.42%,2.8,the Enlightened One,1.0,Mana,Ranged,2011-02-01,2.0,1.0,2.0,1.0,2.0,Magic
+Karthus,Mage,JUNGLE,C,48.40%,1.64%,1.67%,2.53,the Deathsinger,2.0,Mana,Ranged,2009-06-12,3.0,1.0,1.0,1.0,2.0,Magic
+Kassadin,Assassin,MID,God,52.30%,7.72%,36.28%,2.71,the Void Walker,2.0,Mana,Melee,2009-08-07,3.0,2.0,1.0,3.0,1.0,Magic
+Katarina,Assassin,MID,S,48.73%,7.44%,8.12%,2.34,the Sinister Blade,2.0,,Melee,2009-09-19,3.0,1.0,1.0,3.0,1.0,Magic
+Kayle,Fighter,TOP,B,50.92%,2.13%,0.46%,1.82,the Righteous,2.0,Mana,Melee,2009-02-21,3.0,1.0,1.0,1.0,3.0,Physical
+Kayn,Fighter,JUNGLE,A,48.23%,6.68%,5.46%,2.39,the Shadow Reaper,2.0,Mana,Melee,2017-07-12,3.0,1.0,1.0,3.0,1.0,Physical
+Kennen,Mage,TOP,C,48.01%,1.18%,0.32%,1.93,the Heart of the Tempest,2.0,Energy,Ranged,2010-04-08,3.0,1.0,3.0,1.0,1.0,Magic
+Kha'Zix,Assassin,JUNGLE,A,49.88%,4.78%,1.94%,2.58,the Voidreaver,2.0,Mana,Melee,2012-09-27,3.0,1.0,1.0,2.0,1.0,Physical
+Kindred,Marksman,JUNGLE,A,49.40%,6.20%,8.83%,2.26,The Eternal Hunters,3.0,Mana,Ranged,2015-10-14,3.0,1.0,2.0,3.0,2.0,Physical
+Kled,Fighter,TOP,A,52.03%,2.30%,0.95%,2.39,the Cantankerous Cavalier,2.0,Courage,Melee,2016-08-10,3.0,2.0,1.0,2.0,1.0,Physical
+Kog'Maw,Marksman,ADC,C,52.42%,1.83%,0.41%,2.23,the Mouth of the Abyss,2.0,Mana,Ranged,2010-06-24,3.0,1.0,1.0,1.0,1.0,Physical
+LeBlanc,Assassin,MID,B,46.47%,2.90%,4.04%,2.75,the Deceiver,2.0,Mana,Ranged,2010-11-02,3.0,1.0,2.0,3.0,1.0,Magic
+Lee Sin,Fighter,JUNGLE,S,47.13%,9.54%,4.07%,2.66,the Blind Monk,2.0,Energy,Melee,2011-04-01,3.0,2.0,2.0,3.0,1.0,Physical
+Leona,Tank,SUPPORT,A,50.11%,4.97%,4.18%,2.38,the Radiant Dawn,1.0,Mana,Melee,2011-07-13,1.0,3.0,3.0,1.0,1.0,Physical
+Lillia,Fighter,JUNGLE,B,49.72%,2.54%,1.52%,2.79,the Bashful Bloom,3.0,Mana,Melee,2020-07-22,3.0,1.0,2.0,2.0,2.0,Magic
+Lissandra,Mage,MID,A,50.81%,3.53%,0.89%,2.52,the Ice Witch,2.0,Mana,Ranged,2013-04-30,3.0,1.0,3.0,2.0,1.0,Magic
+Lucian,Marksman,ADC,A,49.61%,10.96%,5.45%,2.29,the Purifier,2.0,Mana,Ranged,2013-08-22,3.0,1.0,1.0,3.0,1.0,Physical
+Lulu,Support,SUPPORT,God,49.89%,9.58%,9.96%,3.06,the Fae Sorceress,2.0,Mana,Ranged,2012-03-20,2.0,1.0,2.0,1.0,3.0,Magic
+Lux,Mage,SUPPORT,God,51.19%,13.65%,10.76%,2.56,the Lady of Luminosity,1.0,Mana,Ranged,2010-10-19,3.0,1.0,2.0,1.0,2.0,Magic
+Malphite,Tank,TOP,A,49.54%,3.36%,2.58%,2.4,Shard of the Monolith,1.0,Mana,Melee,2009-09-02,1.0,3.0,3.0,1.0,1.0,Magic
+Malzahar,Mage,MID,A,51.52%,3.69%,3.69%,2.35,the Prophet of the Void,1.0,Mana,Ranged,2010-06-01,3.0,1.0,3.0,1.0,2.0,Magic
+Maokai,Tank,JUNGLE,God,54.31%,9.84%,27.50%,3.02,the Twisted Treant,1.0,Mana,Melee,2011-02-16,1.0,3.0,3.0,1.0,2.0,Magic
+Master Yi,Assassin,JUNGLE,S,50.35%,7.11%,18.30%,2.13,the Wuju Bladesman,1.0,Mana,Melee,2009-02-21,3.0,1.0,1.0,2.0,1.0,Physical
+Miss Fortune,Marksman,ADC,A,50.44%,8.52%,2.10%,2.26,the Bounty Hunter,1.0,Mana,Ranged,2010-09-08,3.0,1.0,1.0,1.0,1.0,Physical
+Mordekaiser,Fighter,TOP,S,50.23%,6.82%,14.83%,1.88,the Iron Revenant,2.0,Shield,Melee,2010-02-24,3.0,2.0,1.0,1.0,2.0,Magic
+Morgana,Mage,SUPPORT,God,50.06%,7.26%,25.67%,2.52,the Fallen,1.0,Mana,Ranged,2009-02-21,2.0,1.0,3.0,1.0,2.0,Magic
+Nami,Support,SUPPORT,God,51.61%,13.02%,6.89%,3.29,the Tidecaller,2.0,Mana,Ranged,2012-12-07,1.0,1.0,3.0,1.0,2.0,Magic
+Nasus,Fighter,TOP,A,51.14%,4.60%,4.19%,1.99,the Curator of the Sands,1.0,Mana,Melee,2009-10-01,2.0,3.0,2.0,1.0,1.0,Physical
+Nautilus,Tank,SUPPORT,S,50.09%,7.83%,7.62%,2.31,the Titan of the Depths,2.0,Mana,Melee,2012-02-14,1.0,3.0,3.0,1.0,1.0,Magic
+Neeko,Mage,MID,B,51.21%,1.42%,0.41%,2.36,the Curious Chameleon,1.0,Mana,Ranged,2018-12-05,3.0,1.0,3.0,1.0,1.0,Magic
+Nidalee,Assassin,JUNGLE,B,47.46%,3.33%,1.28%,2.87,the Bestial Huntress,2.0,Mana,Ranged,2009-12-17,3.0,1.0,1.0,3.0,2.0,Magic
+Nilah,Marksman,ADC,C,52.81%,2.64%,4.99%,2.23,the Joy Unbound,3.0,Mana,Melee,2022-07-13,3.0,1.0,1.0,3.0,2.0,Physical
+Nocturne,Assassin,JUNGLE,A,50.80%,3.47%,2.05%,2.6,the Eternal Nightmare,1.0,Mana,Melee,2011-03-15,3.0,1.0,2.0,2.0,2.0,Physical
+Nunu,Tank,JUNGLE,A,49.34%,4.40%,1.30%,2.8,,,,,,,,,,,
+Olaf,Fighter,TOP,A,52.21%,3.34%,2.37%,1.87,the Berserker,1.0,Mana,Melee,2010-06-09,2.0,2.0,2.0,1.0,1.0,Physical
+Orianna,Mage,MID,B,50.36%,2.36%,0.16%,2.76,the Lady of Clockwork,2.0,Mana,Ranged,2011-06-01,2.0,1.0,2.0,1.0,2.0,Magic
+Ornn,Tank,TOP,A,51.31%,4.06%,0.64%,2.47,The Fire below the Mountain,2.0,Mana,Melee,2017-08-23,1.0,3.0,3.0,1.0,2.0,Physical
+Pantheon,Fighter,SUPPORT,D,48.44%,2.03%,1.16%,1.92,the Unbreakable Spear,1.0,Mana,Melee,2010-02-02,3.0,2.0,2.0,2.0,1.0,Physical
+Poppy,Tank,JUNGLE,D,48.51%,1.20%,0.52%,2.7,Keeper of the Hammer,2.0,Mana,Melee,2010-01-13,2.0,3.0,3.0,2.0,1.0,Physical
+Pyke,Support,SUPPORT,S,49.29%,8.26%,13.91%,2.21,the Bloodharbor Ripper,2.0,Mana,Melee,2018-05-31,2.0,1.0,3.0,3.0,1.0,Physical
+Qiyana,Assassin,MID,C,48.10%,2.62%,0.94%,2.09,Empress of the Elements,3.0,Mana,Melee,2019-06-28,3.0,1.0,2.0,2.0,1.0,Physical
+Quinn,Marksman,TOP,A,53.27%,1.30%,0.60%,1.93,Demacia's Wings,2.0,Mana,Ranged,2013-03-01,3.0,1.0,2.0,3.0,1.0,Physical
+Rakan,Support,SUPPORT,A,51.54%,3.96%,0.22%,2.97,The Charmer,2.0,Mana,Melee,2017-04-19,1.0,2.0,3.0,3.0,3.0,Magic
+Rammus,Tank,JUNGLE,A,51.19%,2.64%,8.72%,3.13,the Armordillo,1.0,Mana,Melee,2009-07-10,2.0,3.0,3.0,2.0,1.0,Physical
+Rek'Sai,Fighter,JUNGLE,C,48.73%,1.69%,0.80%,2.44,the Void Burrower,2.0,Rage,Melee,2014-12-11,2.0,2.0,2.0,2.0,2.0,Physical
+Rell,Tank,SUPPORT,B,52.22%,2.15%,0.38%,2.5,the Iron Maiden,2.0,Mana,Melee,2020-12-10,1.0,3.0,3.0,2.0,2.0,Magic
+Renata Glasc,Support,SUPPORT,A,51.27%,3.67%,1.79%,2.75,the Chem-Baroness,2.0,Mana,Ranged,2022-02-17,2.0,1.0,3.0,1.0,2.0,Magic
+Renekton,Fighter,TOP,A,48.48%,4.44%,2.45%,1.8,the Butcher of the Sands,1.0,Fury,Melee,2011-01-18,2.0,2.0,2.0,2.0,1.0,Physical
+Rengar,Assassin,JUNGLE,B,48.70%,3.85%,7.52%,2.35,the Pridestalker,2.0,Ferocity,Melee,2012-08-21,3.0,1.0,2.0,2.0,1.0,Physical
+Riven,Fighter,TOP,A,49.31%,4.19%,1.42%,1.9,the Exile,2.0,,Melee,2011-09-14,3.0,2.0,2.0,3.0,1.0,Physical
+Rumble,Fighter,MID,B,50.56%,1.22%,0.54%,2.54,the Mechanized Menace,2.0,Heat,Melee,2011-04-26,3.0,2.0,2.0,1.0,1.0,Magic
+Ryze,Mage,MID,S,50.06%,7.45%,4.14%,2.47,the Rune Mage,2.0,Mana,Ranged,2009-02-21,3.0,1.0,2.0,2.0,2.0,Magic
+Samira,Marksman,ADC,God,52.01%,11.97%,26.31%,2.37,the Desert Rose,2.0,Mana,Ranged,2020-09-21,3.0,2.0,1.0,3.0,1.0,Physical
+Sejuani,Tank,JUNGLE,A,50.69%,4.31%,0.91%,3.27,Fury of the North,2.0,Mana,Melee,2012-01-17,2.0,2.0,3.0,2.0,1.0,Magic
+Senna,Marksman,SUPPORT,A,49.45%,4.82%,1.37%,2.54,the Redeemer,2.0,Mana,Ranged,2019-11-10,2.0,1.0,2.0,1.0,3.0,Physical
+Seraphine,Mage,SUPPORT,A,49.66%,4.40%,1.22%,2.49,the Starry-Eyed Songstress,1.0,Mana,Ranged,2020-10-29,3.0,1.0,3.0,1.0,2.0,Magic
+Sett,Fighter,TOP,S,50.30%,7.40%,4.49%,1.78,the Boss,2.0,Grit,Melee,2020-01-14,2.0,2.0,2.0,2.0,1.0,Physical
+Shaco,Assassin,JUNGLE,S,49.55%,5.75%,15.81%,2.78,the Demon Jester,2.0,Mana,Melee,2009-10-10,3.0,1.0,2.0,2.0,2.0,Physical
+Shen,Tank,TOP,S,52.13%,4.79%,0.95%,3.03,the Eye of Twilight,2.0,Energy,Melee,2010-03-24,2.0,3.0,2.0,2.0,3.0,Physical
+Shyvana,Fighter,JUNGLE,C,51.33%,1.37%,0.28%,2.55,the Half-Dragon,1.0,Fury,Melee,2011-11-01,2.0,2.0,1.0,2.0,1.0,Physical
+Singed,Tank,TOP,B,51.45%,1.88%,0.61%,2.03,the Mad Chemist,2.0,Mana,Melee,2009-04-18,2.0,3.0,2.0,2.0,1.0,Magic
+Sion,Tank,TOP,A,50.46%,4.16%,1.20%,1.67,The Undead Juggernaut,1.0,Mana,Melee,2009-02-21,2.0,3.0,3.0,1.0,1.0,Physical
+Sivir,Marksman,ADC,B,50.34%,5.34%,0.69%,2.48,the Battle Mistress,2.0,Mana,Ranged,2009-02-21,3.0,1.0,1.0,1.0,2.0,Physical
+Skarner,Fighter,JUNGLE,C,52.15%,0.76%,0.15%,2.75,the Primordial Sovereign,2.0,Mana,Melee,2011-08-09,2.0,3.0,3.0,2.0,1.0,Physical
+Sona,Support,SUPPORT,S,53.03%,4.29%,0.27%,2.99,Maven of the Strings,1.0,Mana,Ranged,2010-09-21,2.0,1.0,2.0,1.0,2.0,Magic
+Soraka,Support,SUPPORT,S,50.99%,5.78%,2.48%,2.79,the Starchild,1.0,Mana,Ranged,2009-02-21,1.0,1.0,2.0,1.0,3.0,Magic
+Swain,Mage,SUPPORT,A,51.66%,3.85%,3.73%,2.44,the Noxian Grand General,2.0,Mana,Ranged,2010-10-05,2.0,2.0,2.0,1.0,1.0,Magic
+Sylas,Mage,JUNGLE,God,49.50%,8.73%,22.96%,2.52,the Unshackled,3.0,Mana,Melee,2019-01-25,2.0,2.0,1.0,3.0,1.0,Magic
+Syndra,Mage,MID,S,49.65%,6.20%,3.80%,2.31,the Dark Sovereign,2.0,Mana,Ranged,2012-09-13,3.0,1.0,2.0,1.0,1.0,Magic
+Tahm Kench,Support,TOP,B,49.25%,1.79%,0.79%,2.37,The River King,1.0,Mana,Melee,2015-07-09,2.0,3.0,2.0,1.0,3.0,Magic
+Taliyah,Mage,MID,B,51.08%,1.31%,0.40%,2.37,the Stoneweaver,2.0,Mana,Ranged,2016-05-18,3.0,1.0,2.0,1.0,3.0,Magic
+Talon,Assassin,MID,B,49.85%,3.37%,1.31%,2.23,the Blade's Shadow,2.0,Mana,Melee,2011-08-24,3.0,1.0,1.0,2.0,1.0,Physical
+Taric,Support,SUPPORT,B,52.44%,1.74%,0.31%,2.78,the Shield of Valoran,2.0,Mana,Melee,2009-08-19,1.0,2.0,2.0,1.0,3.0,Physical
+Teemo,Marksman,TOP,A,49.99%,3.76%,6.30%,1.75,the Swift Scout,1.0,Mana,Ranged,2009-02-21,3.0,1.0,2.0,1.0,2.0,Magic
+Thresh,Support,SUPPORT,S,50.08%,8.93%,2.14%,2.64,the Chain Warden,3.0,Mana,Ranged,2013-01-23,1.0,2.0,3.0,1.0,3.0,Physical
+Tristana,Marksman,ADC,A,51.38%,7.86%,3.71%,2.4,the Yordle Gunner,1.0,Mana,Ranged,2009-02-21,3.0,1.0,2.0,2.0,1.0,Physical
+Trundle,Fighter,JUNGLE,D,48.01%,1.42%,0.90%,2.59,the Troll King,1.0,Mana,Melee,2010-12-01,2.0,3.0,1.0,1.0,2.0,Physical
+Tryndamere,Fighter,TOP,B,49.18%,2.57%,2.44%,1.8,the Barbarian King,1.0,Fury,Melee,2009-05-01,3.0,2.0,1.0,2.0,1.0,Physical
+Twisted Fate,Mage,MID,B,49.29%,2.72%,0.20%,2.44,the Card Master,2.0,Mana,Ranged,2009-02-21,3.0,1.0,2.0,2.0,2.0,Magic
+Twitch,Marksman,ADC,A,51.29%,5.92%,11.24%,2.45,the Plague Rat,2.0,Mana,Ranged,2009-05-01,3.0,1.0,1.0,2.0,1.0,Physical
+Udyr,Fighter,JUNGLE,S,52.54%,6.18%,19.75%,2.72,the Spirit Walker,1.0,Mana,Melee,2009-12-02,2.0,3.0,2.0,2.0,1.0,Physical
+Urgot,Fighter,TOP,A,51.31%,2.67%,0.85%,1.97,the Dreadnought,2.0,Mana,Ranged,2010-08-24,2.0,2.0,2.0,1.0,1.0,Physical
+Varus,Marksman,ADC,S,50.18%,11.57%,3.82%,2.42,the Arrow of Retribution,2.0,Mana,Ranged,2012-05-08,3.0,1.0,2.0,1.0,1.0,Physical
+Vayne,Marksman,ADC,C,49.20%,5.79%,5.40%,2.09,the Night Hunter,2.0,Mana,Ranged,2011-05-10,3.0,1.0,2.0,2.0,1.0,Physical
+Veigar,Mage,MID,A,49.76%,3.57%,2.02%,2.29,the Tiny Master of Evil,2.0,Mana,Ranged,2009-07-24,3.0,1.0,3.0,1.0,1.0,Magic
+Vel'Koz,Mage,SUPPORT,B,51.43%,2.04%,0.51%,2.25,the Eye of the Void,2.0,Mana,Ranged,2014-02-27,3.0,1.0,2.0,1.0,1.0,Magic
+Vex,Mage,MID,S,51.27%,4.79%,6.57%,2.47,the Gloomist,2.0,Mana,Ranged,2021-09-23,3.0,2.0,2.0,2.0,1.0,Magic
+Vi,Fighter,JUNGLE,S,51.82%,5.96%,1.49%,2.58,the Piltover Enforcer,1.0,Mana,Melee,2012-12-19,2.0,2.0,3.0,2.0,1.0,Physical
+Viego,Assassin,JUNGLE,A,48.24%,7.25%,2.71%,2.41,The Ruined King,3.0,,Melee,2021-01-21,3.0,1.0,2.0,2.0,1.0,Physical
+Viktor,Mage,MID,S,51.10%,5.76%,2.89%,2.32,the Herald of the Arcane,3.0,Mana,Ranged,2011-12-29,3.0,1.0,2.0,1.0,1.0,Magic
+Vladimir,Mage,MID,A,49.94%,4.07%,4.68%,2.41,the Crimson Reaper,2.0,Crimson Rush,Ranged,2010-07-27,3.0,2.0,1.0,1.0,1.0,Magic
+Volibear,Fighter,TOP,C,48.32%,1.81%,0.95%,1.78,the Relentless Storm,1.0,Mana,Melee,2011-11-29,2.0,3.0,2.0,2.0,1.0,Physical
+Warwick,Fighter,JUNGLE,A,49.82%,4.77%,7.12%,2.21,the Uncaged Wrath of Zaun,1.0,Mana,Melee,2009-02-21,2.0,2.0,2.0,1.0,1.0,Physical
+Wukong,Fighter,JUNGLE,S,51.41%,5.62%,2.71%,2.8,the Monkey King,1.0,Mana,Melee,2011-07-26,2.0,2.0,2.0,2.0,1.0,Physical
+Xayah,Marksman,ADC,A,51.81%,8.54%,1.24%,2.51,the Rebel,2.0,Mana,Ranged,2017-04-19,3.0,2.0,3.0,1.0,1.0,Physical
+Xerath,Mage,SUPPORT,A,51.54%,3.72%,3.11%,2.63,the Magus Ascendant,2.0,Mana,Ranged,2011-10-05,3.0,1.0,2.0,1.0,1.0,Magic
+Xin Zhao,Fighter,JUNGLE,B,51.03%,2.15%,0.28%,2.3,the Seneschal of Demacia,1.0,Mana,Melee,2010-07-13,2.0,2.0,2.0,2.0,1.0,Physical
+Yasuo,Fighter,MID,God,49.44%,11.73%,19.86%,1.75,the Unforgiven,3.0,Flow,Melee,2013-12-13,3.0,1.0,2.0,3.0,2.0,Physical
+Yone,Assassin,MID,God,50.42%,8.52%,10.53%,1.94,the Unforgotten,3.0,Flow,Melee,2020-08-06,3.0,1.0,2.0,3.0,1.0,Physical
+Yorick,Fighter,TOP,B,51.01%,3.02%,2.71%,1.56,Shepherd of Souls,2.0,Mana,Melee,2011-06-22,2.0,2.0,2.0,1.0,2.0,Physical
+Yuumi,Support,SUPPORT,S,44.44%,7.96%,19.86%,3.88,the Magical Cat,1.0,Mana,Ranged,2019-05-14,1.0,1.0,1.0,3.0,3.0,Magic
+Zac,Tank,JUNGLE,God,52.12%,6.49%,14.77%,3.53,the Secret Weapon,1.0,Health,Melee,2013-03-29,2.0,3.0,3.0,2.0,1.0,Magic
+Zed,Assassin,MID,God,48.68%,10.00%,36.90%,2.22,the Master of Shadows,3.0,Energy,Melee,2012-11-13,3.0,1.0,1.0,3.0,1.0,Physical
+Zeri,Marksman,ADC,B,49.84%,6.55%,2.45%,2.49,The Spark of Zaun,2.0,Mana,Ranged,2022-01-20,2.0,1.0,2.0,3.0,0.0,Physical
+Ziggs,Mage,MID,B,50.44%,1.40%,0.23%,2.51,the Hexplosives Expert,2.0,Mana,Ranged,2012-02-01,3.0,1.0,2.0,2.0,1.0,Magic
+Zilean,Support,SUPPORT,A,50.95%,2.67%,1.40%,3.11,the Chronokeeper,2.0,Mana,Ranged,2009-04-18,2.0,1.0,2.0,2.0,3.0,Magic
+Zoe,Mage,MID,A,49.14%,3.45%,1.45%,2.6,the Aspect of Twilight,3.0,Mana,Ranged,2017-11-21,3.0,1.0,2.0,2.0,1.0,Magic
+Zyra,Mage,SUPPORT,A,51.13%,3.67%,1.94%,2.19,Rise of the Thorns,2.0,Mana,Ranged,2012-07-24,3.0,1.0,3.0,1.0,1.0,Magic
